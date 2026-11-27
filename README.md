@@ -55,4 +55,4 @@ SMOTE significantly improves recall for the minority (churn) class without sacri
 
 ---
 
-*Benson Moses Palaparthi — [linkedin.com/in/benson-moses-palaparthi](https://www.linkedin.com/in/benson-moses-palaparthi/)*
+*Benson P — [linkedin.com/in/benson-moses](https://www.linkedin.com/in/benson-moses/)*
